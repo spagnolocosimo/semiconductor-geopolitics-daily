@@ -1,11 +1,4 @@
-# Only first-party source URLs are publishable. Add RSS URLs only after testing them.
-# RSS feeds are optional. The Federal Register API runs by default.
 feeds: []
-# Example:
-# feeds:
-#   - name: Agency news
-#     url: https://agency.gov/verified-feed.xml
-#     allowed_hosts: [agency.gov]
 keywords:
   - semiconductor
   - semiconductors
@@ -15,15 +8,12 @@ keywords:
   - lithography
   - export control
   - advanced computing
-  - artificial intelligence accelerator
   - foundry
   - critical minerals
   - gallium
   - germanium
-  - rare earth
   - Taiwan
   - CHIPS Act
-# Filter out incidental references unless policy-relevant terms are present.
 policy_terms:
   - export
   - tariff
