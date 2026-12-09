@@ -151,7 +151,7 @@ def render(items, now, warnings):
         lines += [f'### {i}. [{md(item["title"])}]({item["url"]})', '',
                   f'**Published:** {item["published"]} | **Effective:** {md(item.get("effective") or "Not specified")} | **Source:** {md(item["source"])}', '',
                   md(item.get('summary') or 'No abstract supplied.'), '',
-                  '**Company impact:** Not assessed; requires original document and company disclosures.', '']
+                  '**Investment relevance:** Not assessed; requires original document and company disclosures.', '']
     lines += ['## Evidence table', '', '| Document | Publication date | Source | Effective date |', '|---|---|---|---|']
     for item in items:
         lines.append(f'| [{md(item["title"][:65])}]({item["url"]}) | {item["published"]} | {md(item["source"])} | {md(item.get("effective") or "N/D")} |')
