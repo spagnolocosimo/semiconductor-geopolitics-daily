@@ -168,11 +168,23 @@ def render(items, now, warnings):
 
 
 def make_html(items, now, warnings):
-    cards = ''.join('<article><h2><a href="{}">{}</a></h2><p>{} · {}</p><p>{}</p></article>'.format(
-        html.escape(x['url'], quote=True), html.escape(x['title']),
-        html.escape(str(x['published'])), html.escape(x['source']),
-        html.escape(x.get('summary', '')[:500])) for x in items)
-    return '<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Semiconductor Geopolitics</title><style>body{font:17px/1.6 system-ui;max-width:820px;margin:3rem auto;padding:1rem;background:#f8fafc;color:#172334}article{background:white;border:1px solid #ddd;border-radius:12px;padding:1rem;margin:1rem 0}a{color:#075aa7}</style><h1>Semiconductor Geopolitics</h1><p>Updated: {}</p><p><strong>Automated screening, not independent verification.</strong></p>{}<p><a href="latest.md">Markdown report</a></p></html>'.format(html.escape(now.isoformat()), cards or '<p>No qualifying documents found.</p>')
+    cards = ''.join(
+        '<article><h2><a href="{}">{}</a></h2><p>{} · {}</p><p>{}</p></article>'.format(
+            html.escape(x['url'], quote=True), html.escape(x['title']),
+            html.escape(str(x['published'])), html.escape(x['source']),
+            html.escape(x.get('summary', '')[:500])
+        ) for x in items
+    )
+    return ("""<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Semiconductor Geopolitics</title>
+<style>body{{font:17px/1.6 system-ui;max-width:820px;margin:3rem auto;padding:1rem;background:#f8fafc;color:#172334}}
+article{{background:white;border:1px solid #ddd;border-radius:12px;padding:1rem;margin:1rem 0}}a{{color:#075aa7}}</style>
+<h1>Semiconductor Geopolitics</h1><p>Updated: {}</p>
+<p><strong>Automated screening, not independent verification.</strong></p>{}
+<p><a href="latest.md">Markdown report</a></p></html>""").format(
+        html.escape(now.isoformat()), cards or '<p>No qualifying documents found.</p>'
+    )
 
 
 def main():
