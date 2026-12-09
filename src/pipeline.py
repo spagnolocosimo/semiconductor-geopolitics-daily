@@ -143,7 +143,7 @@ def md(s):
 def render(items, now, warnings):
     lines = [f'# Semiconductor Geopolitics | {now.date().isoformat()}', '',
              f'**As of:** {now.isoformat()}  ',
-             '**Status:** Automated official-source screening; not independently fact-checked.', '',
+             '**Status:** Automated primary-source screening; not independently fact-checked.', '',
              '## Documents for editorial review', '']
     if not items:
         lines += ['No qualifying documents were found in the configured window. This is not evidence that no geopolitical news occurred.', '']
