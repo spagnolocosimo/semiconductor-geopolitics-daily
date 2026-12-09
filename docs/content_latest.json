@@ -1,0 +1,51 @@
+{
+  "as_of": "2026-12-09T14:22:22.029032+01:00",
+  "sections": {
+    "Today": [],
+    "Recent (2–7 days)": [],
+    "Strategic (8–30 days)": [
+      {
+        "title": "Addressing Remote Access to Advanced Semiconductors",
+        "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+        "date": "2026-11-19",
+        "summary": "In this interim final rule (IFR), the Department of Commerce is establishing new rules to prevent certain foreign actors from leveraging advanced computing power based on U.S. technology to threaten U.S. national security and foreign policy interests. First, this rule establishes new restrictions which will apply for exports, reexports, or transfers (in-country) to overseas data centers that remotely supply significant volumes of compute to companies headquartered in Country Group D:5 or Macau. These restrictions will undermine the ability of companies headquartered in countries of concern from using U.S. advanced Super Intelligence (SI) semiconductors to train advanced SI models. Data cente",
+        "publisher": "US Federal Register",
+        "kind": "Rule",
+        "effective": null,
+        "agency": "Commerce Department, Industry and Security Bureau",
+        "evidence": "official_document",
+        "age_days": 20,
+        "score": 6
+      },
+      {
+        "title": "Notice of Receipt of Complaint; Solicitation of Comments Relating to the Public Interest",
+        "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24265/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
+        "date": "2026-11-30",
+        "summary": "Notice is hereby given that the U.S. International Trade Commission has received a complaint entitled Certain Semiconductor Devices, Computing Products Containing the Same, and Components Thereof II, DN 3955; the Commission is soliciting comments on any public interest issues raised by the complaint or complainant's filing pursuant to the Commission's Rules of Practice and Procedure.",
+        "publisher": "US Federal Register",
+        "kind": "Notice",
+        "effective": null,
+        "agency": "International Trade Commission",
+        "evidence": "official_document",
+        "age_days": 9,
+        "score": 2
+      },
+      {
+        "title": "Privacy Act of 1974; Matching Program",
+        "url": "https://www.federalregister.gov/documents/2026/11/16/2026-23237/privacy-act-of-1974-matching-program",
+        "date": "2026-11-16",
+        "summary": "In accordance with subsection (e)(12) of the Privacy Act of 1974, as amended, the U.S. Department of Health and Human Services, Centers for Medicare & Medicaid Services (CMS), is providing notice of a new matching program between CMS and the U.S. Department of Education (ED), Federal Student Aid. The matching program supports eligibility determinations for enrollment in applicable State health subsidy programs under the Patient Protection and Affordable Care Act (PPACA), including Qualified Health Plans (QHPs), Medicaid, the Children's Health Insurance Program (CHIP), and Basic Health Programs (BHPs). The matching program also supports implementation of statutory requirements concerning Medi",
+        "publisher": "US Federal Register",
+        "kind": "Notice",
+        "effective": null,
+        "agency": "Health and Human Services Department, ",
+        "evidence": "official_document",
+        "age_days": 23,
+        "score": 1
+      }
+    ]
+  },
+  "warnings": [
+    "microelectronics: Response did not contain a results array"
+  ]
+}
