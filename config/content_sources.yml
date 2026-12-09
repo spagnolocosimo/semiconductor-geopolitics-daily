@@ -1,0 +1,33 @@
+# Source URLs must be genuine official RSS/Atom feeds; none are assumed.
+official_feeds: []
+search_terms:
+  - semiconductor
+  - microelectronics
+  - advanced computing
+  - export controls
+  - chip
+semiconductor_terms:
+  - semiconductor
+  - microelectronic
+  - chip
+  - advanced computing
+  - integrated circuit
+  - gallium
+  - germanium
+  - lithography
+policy_terms:
+  - export
+  - license
+  - rule
+  - trade
+  - tariff
+  - restriction
+  - security
+  - procurement
+  - sanction
+  - manufacturing
+  - investment
+  - supply chain
+  - subsidy
+  - grant
+max_per_section: 8
