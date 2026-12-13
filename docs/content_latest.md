@@ -1,6 +1,6 @@
 # Semiconductor Geopolitics | 2026-12-13
 
-**As of:** 2026-12-13T00:06:34.624938+01:00  
+**As of:** 2026-12-13T23:50:51.528005+01:00  
 **Editorial status:** Automated source discovery, not independently verified news.
 
 ## The signal
