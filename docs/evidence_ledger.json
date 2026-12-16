@@ -1,8 +1,35 @@
 {
-  "stage1_as_of": "2026-12-15T04:36:51.072304+01:00",
-  "total_candidates": 0,
-  "accepted_primary_links": 0,
-  "records": [],
+  "stage1_as_of": "2026-12-16T03:56:36.064942+01:00",
+  "total_candidates": 2,
+  "accepted_primary_links": 2,
+  "records": [
+    {
+      "title": "Notice of Receipt of Complaint; Solicitation of Comments Relating to the Public Interest",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25506/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
+      "published": "2026-12-15",
+      "effective": null,
+      "publisher": "US Federal Register",
+      "agency": "International Trade Commission",
+      "summary": "Notice is hereby given that the U.S. International Trade Commission has received a complaint entitled Certain 3D NAND Flash Memory Chips and Products Containing the Same, DN 3960; the Commission is soliciting comments on any public interest issues raised by the complaint or complainant's filing pursuant to the Commission's Rules of Practice and Procedure.",
+      "verification": "primary_source_link_only",
+      "independent_corroboration": "not_checked",
+      "company_impact": "not_assessed",
+      "editorial_status": "needs_review"
+    },
+    {
+      "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+      "published": "2026-12-15",
+      "effective": null,
+      "publisher": "US Federal Register",
+      "agency": "Commerce Department, Industry and Security Bureau",
+      "summary": "The Bureau of Industry and Security (BIS) is implementing a worldwide licensing requirement on certain critical quantum and semiconductor commodities, software, and technologies that are essential to U.S. national security--namely, large-scale helium refrigeration systems, cryogenic electronic computer design automation (Cryo-ECAD) software, ultra stable resonator cavities, and backside power delivery (BSPD) software and technology. To establish these controls, this interim final rule (IFR) adds four new Export Control Classification Numbers (E",
+      "verification": "primary_source_link_only",
+      "independent_corroboration": "not_checked",
+      "company_impact": "not_assessed",
+      "editorial_status": "needs_review"
+    }
+  ],
   "coverage": "US Federal Register plus any Stage 1 feeds; additional feed domains require an explicit allowlist update",
   "notice": "Primary-source provenance only; independent corroboration and financial implications are not verified."
 }
