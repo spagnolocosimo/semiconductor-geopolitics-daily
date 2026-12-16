@@ -1,7 +1,34 @@
 {
-  "as_of": "2026-12-15T04:37:10.809063+01:00",
+  "as_of": "2026-12-16T03:56:49.422100+01:00",
   "sections": {
-    "Today": [],
+    "Today": [
+      {
+        "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
+        "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+        "date": "2026-12-15",
+        "summary": "The Bureau of Industry and Security (BIS) is implementing a worldwide licensing requirement on certain critical quantum and semiconductor commodities, software, and technologies that are essential to U.S. national security--namely, large-scale helium refrigeration systems, cryogenic electronic computer design automation (Cryo-ECAD) software, ultra stable resonator cavities, and backside power delivery (BSPD) software and technology. To establish these controls, this interim final rule (IFR) adds four new Export Control Classification Numbers (ECCNs) to the Commerce Control List (CCL) and revises four existing ECCNs. This IFR amends the Export Administration Regulations (EAR) to ensure that t",
+        "publisher": "US Federal Register",
+        "kind": "Rule",
+        "effective": null,
+        "agency": "Commerce Department, Industry and Security Bureau",
+        "evidence": "official_document",
+        "age_days": 1,
+        "score": 5
+      },
+      {
+        "title": "Notice of Receipt of Complaint; Solicitation of Comments Relating to the Public Interest",
+        "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25506/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
+        "date": "2026-12-15",
+        "summary": "Notice is hereby given that the U.S. International Trade Commission has received a complaint entitled Certain 3D NAND Flash Memory Chips and Products Containing the Same, DN 3960; the Commission is soliciting comments on any public interest issues raised by the complaint or complainant's filing pursuant to the Commission's Rules of Practice and Procedure.",
+        "publisher": "US Federal Register",
+        "kind": "Notice",
+        "effective": null,
+        "agency": "International Trade Commission",
+        "evidence": "official_document",
+        "age_days": 1,
+        "score": 2
+      }
+    ],
     "Recent (2–7 days)": [],
     "Strategic (8–30 days)": [
       {
@@ -14,7 +41,7 @@
         "effective": null,
         "agency": "Commerce Department, Industry and Security Bureau",
         "evidence": "official_document",
-        "age_days": 26,
+        "age_days": 27,
         "score": 6
       },
       {
@@ -27,7 +54,7 @@
         "effective": null,
         "agency": "International Trade Commission",
         "evidence": "official_document",
-        "age_days": 15,
+        "age_days": 16,
         "score": 2
       },
       {
@@ -40,7 +67,7 @@
         "effective": null,
         "agency": "Health and Human Services Department, ",
         "evidence": "official_document",
-        "age_days": 29,
+        "age_days": 30,
         "score": 1
       }
     ]

@@ -1,17 +1,31 @@
-# Semiconductor Geopolitics | 2026-12-15
+# Semiconductor Geopolitics | 2026-12-16
 
-**As of:** 2026-12-15T04:37:10.809063+01:00  
+**As of:** 2026-12-16T03:56:49.422100+01:00  
 **Editorial status:** Automated source discovery, not independently verified news.
 
 ## The signal
 
-3 source-linked policy documents or official announcements were selected for review. These are **candidates**, not verified investment conclusions.
+5 source-linked policy documents or official announcements were selected for review. These are **candidates**, not verified investment conclusions.
 
 The monitor separates newly published items from older policy context. It does not relabel old documents as breaking news.
 
 ## Today
 
-No qualifying items in this window.
+### [Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies](https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies)
+
+**Published:** 2026-12-15 | **Publisher:** US Federal Register | **Document type:** Rule
+
+The Bureau of Industry and Security (BIS) is implementing a worldwide licensing requirement on certain critical quantum and semiconductor commodities, software, and technologies that are essential to U.S. national security--namely, large-scale helium refrigeration systems, cryogenic electronic computer design automation (Cryo-ECAD) software, ultra stable resonator cavities, and backside power delivery (BSPD) software and technology. To establish these controls, this interim final rule (IFR) adds four new Export Control Classification Numbers (ECCNs) to the Commerce Control List (CCL) and revises four existing ECCNs. This IFR amends the Export Administration Regulations (EAR) to ensure that t
+
+**Investor interpretation:** Not assessed. Verify legal status, affected products and company exposure.
+
+### [Notice of Receipt of Complaint; Solicitation of Comments Relating to the Public Interest](https://www.federalregister.gov/documents/2026/12/15/2026-25506/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest)
+
+**Published:** 2026-12-15 | **Publisher:** US Federal Register | **Document type:** Notice
+
+Notice is hereby given that the U.S. International Trade Commission has received a complaint entitled Certain 3D NAND Flash Memory Chips and Products Containing the Same, DN 3960; the Commission is soliciting comments on any public interest issues raised by the complaint or complainant's filing pursuant to the Commission's Rules of Practice and Procedure.
+
+**Investor interpretation:** Not assessed. Verify legal status, affected products and company exposure.
 
 ## Recent (2–7 days)
 
