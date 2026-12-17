@@ -1,6 +1,6 @@
-# Semiconductor Geopolitics | 2026-12-16
+# Semiconductor Geopolitics | 2026-12-17
 
-**As of:** 2026-12-16T18:57:24.314213+01:00  
+**As of:** 2026-12-17T15:21:05.481755+01:00  
 **Status:** Automated primary-source screening; not independently fact-checked.
 
 ## Documents for editorial review
