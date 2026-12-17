@@ -1,15 +1,19 @@
-# Semiconductor Geopolitics | 2026-12-16
+# Semiconductor Geopolitics | 2026-12-17
 
-**As of:** 2026-12-16T18:57:39.113717+01:00  
+**As of:** 2026-12-17T15:21:26.080865+01:00  
 **Editorial status:** Automated source discovery, not independently verified news.
 
 ## The signal
 
-5 source-linked policy documents or official announcements were selected for review. These are **candidates**, not verified investment conclusions.
+4 source-linked policy documents or official announcements were selected for review. These are **candidates**, not verified investment conclusions.
 
 The monitor separates newly published items from older policy context. It does not relabel old documents as breaking news.
 
 ## Today
+
+No qualifying items in this window.
+
+## Recent (2–7 days)
 
 ### [Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies](https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies)
 
@@ -27,10 +31,6 @@ Notice is hereby given that the U.S. International Trade Commission has received
 
 **Investor interpretation:** Not assessed. Verify legal status, affected products and company exposure.
 
-## Recent (2–7 days)
-
-No qualifying items in this window.
-
 ## Strategic (8–30 days)
 
 ### [Addressing Remote Access to Advanced Semiconductors](https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors)
@@ -46,14 +46,6 @@ In this interim final rule (IFR), the Department of Commerce is establishing new
 **Published:** 2026-11-30 | **Publisher:** US Federal Register | **Document type:** Notice
 
 Notice is hereby given that the U.S. International Trade Commission has received a complaint entitled Certain Semiconductor Devices, Computing Products Containing the Same, and Components Thereof II, DN 3955; the Commission is soliciting comments on any public interest issues raised by the complaint or complainant's filing pursuant to the Commission's Rules of Practice and Procedure.
-
-**Investor interpretation:** Not assessed. Verify legal status, affected products and company exposure.
-
-### [Privacy Act of 1974; Matching Program](https://www.federalregister.gov/documents/2026/11/16/2026-23237/privacy-act-of-1974-matching-program)
-
-**Published:** 2026-11-16 | **Publisher:** US Federal Register | **Document type:** Notice
-
-In accordance with subsection (e)(12) of the Privacy Act of 1974, as amended, the U.S. Department of Health and Human Services, Centers for Medicare & Medicaid Services (CMS), is providing notice of a new matching program between CMS and the U.S. Department of Education (ED), Federal Student Aid. The matching program supports eligibility determinations for enrollment in applicable State health subsidy programs under the Patient Protection and Affordable Care Act (PPACA), including Qualified Health Plans (QHPs), Medicaid, the Children's Health Insurance Program (CHIP), and Basic Health Programs (BHPs). The matching program also supports implementation of statutory requirements concerning Medi
 
 **Investor interpretation:** Not assessed. Verify legal status, affected products and company exposure.
 

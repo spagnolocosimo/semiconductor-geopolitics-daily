@@ -1,7 +1,8 @@
 {
-  "as_of": "2026-12-16T18:57:39.113717+01:00",
+  "as_of": "2026-12-17T15:21:26.080865+01:00",
   "sections": {
-    "Today": [
+    "Today": [],
+    "Recent (2–7 days)": [
       {
         "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
         "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
@@ -12,7 +13,7 @@
         "effective": null,
         "agency": "Commerce Department, Industry and Security Bureau",
         "evidence": "official_document",
-        "age_days": 1,
+        "age_days": 2,
         "score": 5
       },
       {
@@ -25,11 +26,10 @@
         "effective": null,
         "agency": "International Trade Commission",
         "evidence": "official_document",
-        "age_days": 1,
+        "age_days": 2,
         "score": 2
       }
     ],
-    "Recent (2–7 days)": [],
     "Strategic (8–30 days)": [
       {
         "title": "Addressing Remote Access to Advanced Semiconductors",
@@ -41,7 +41,7 @@
         "effective": null,
         "agency": "Commerce Department, Industry and Security Bureau",
         "evidence": "official_document",
-        "age_days": 27,
+        "age_days": 28,
         "score": 6
       },
       {
@@ -54,21 +54,8 @@
         "effective": null,
         "agency": "International Trade Commission",
         "evidence": "official_document",
-        "age_days": 16,
+        "age_days": 17,
         "score": 2
-      },
-      {
-        "title": "Privacy Act of 1974; Matching Program",
-        "url": "https://www.federalregister.gov/documents/2026/11/16/2026-23237/privacy-act-of-1974-matching-program",
-        "date": "2026-11-16",
-        "summary": "In accordance with subsection (e)(12) of the Privacy Act of 1974, as amended, the U.S. Department of Health and Human Services, Centers for Medicare & Medicaid Services (CMS), is providing notice of a new matching program between CMS and the U.S. Department of Education (ED), Federal Student Aid. The matching program supports eligibility determinations for enrollment in applicable State health subsidy programs under the Patient Protection and Affordable Care Act (PPACA), including Qualified Health Plans (QHPs), Medicaid, the Children's Health Insurance Program (CHIP), and Basic Health Programs (BHPs). The matching program also supports implementation of statutory requirements concerning Medi",
-        "publisher": "US Federal Register",
-        "kind": "Notice",
-        "effective": null,
-        "agency": "Health and Human Services Department, ",
-        "evidence": "official_document",
-        "age_days": 30,
-        "score": 1
       }
     ]
   },
