@@ -1,6 +1,6 @@
 # Semiconductor Geopolitics | Editorial review queue
 
-**Stage 1 as of:** 2026-12-16T18:57:24.314213+01:00
+**Stage 1 as of:** 2026-12-17T15:21:05.481755+01:00
 **Status:** Not approved for publication. Primary-source screening is not independent fact-checking.
 
 **Candidates:** 2 | **Accepted first-party links:** 2
