@@ -1,28 +1,5 @@
 {
-  "as_of": "2026-12-18T14:51:41.347266+01:00",
-  "items": [
-    {
-      "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
-      "summary": "The Bureau of Industry and Security (BIS) is implementing a worldwide licensing requirement on certain critical quantum and semiconductor commodities, software, and technologies that are essential to U.S. national security--namely, large-scale helium refrigeration systems, cryogenic electronic computer design automation (Cryo-ECAD) software, ultra stable resonator cavities, and backside power delivery (BSPD) software and technology. To establish these controls, this interim final rule (IFR) adds four new Export Control Classification Numbers (ECCNs) to the Commerce Control List (CCL) and revises four existing ECCNs. This IFR amends the Export Administration Regulations (EAR) to ensure that the licensing requirements and policies are consistent with U.S. national security concerns related to these critical quantum and semiconductor technologies. BIS solicits public comments on these actions.",
-      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
-      "published": "2026-12-15",
-      "effective": null,
-      "source": "US Federal Register",
-      "kind": "Rule",
-      "agency": "Commerce Department, Industry and Security Bureau",
-      "score": 5
-    },
-    {
-      "title": "Notice of Receipt of Complaint; Solicitation of Comments Relating to the Public Interest",
-      "summary": "Notice is hereby given that the U.S. International Trade Commission has received a complaint entitled Certain 3D NAND Flash Memory Chips and Products Containing the Same, DN 3960; the Commission is soliciting comments on any public interest issues raised by the complaint or complainant's filing pursuant to the Commission's Rules of Practice and Procedure.",
-      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25506/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest",
-      "published": "2026-12-15",
-      "effective": null,
-      "source": "US Federal Register",
-      "kind": "Notice",
-      "agency": "International Trade Commission",
-      "score": 2
-    }
-  ],
+  "as_of": "2026-12-19T14:14:22.949488+01:00",
+  "items": [],
   "warnings": []
 }
