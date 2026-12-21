@@ -1,11 +1,11 @@
-# Semiconductor Geopolitics | 2026-12-19
+# Semiconductor Geopolitics | 2026-12-21
 
-**As of:** 2026-12-19T14:14:44.148531+01:00  
+**As of:** 2026-12-21T17:52:44.968176+01:00  
 **Editorial status:** Automated source discovery, not independently verified news.
 
 ## The signal
 
-4 source-linked policy documents or official announcements were selected for review. These are **candidates**, not verified investment conclusions.
+3 source-linked policy documents or official announcements were selected for review. These are **candidates**, not verified investment conclusions.
 
 The monitor separates newly published items from older policy context. It does not relabel old documents as breaking news.
 
@@ -32,14 +32,6 @@ Notice is hereby given that the U.S. International Trade Commission has received
 **Investor interpretation:** Not assessed. Verify legal status, affected products and company exposure.
 
 ## Strategic (8–30 days)
-
-### [Addressing Remote Access to Advanced Semiconductors](https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors)
-
-**Published:** 2026-11-19 | **Publisher:** US Federal Register | **Document type:** Rule
-
-In this interim final rule (IFR), the Department of Commerce is establishing new rules to prevent certain foreign actors from leveraging advanced computing power based on U.S. technology to threaten U.S. national security and foreign policy interests. First, this rule establishes new restrictions which will apply for exports, reexports, or transfers (in-country) to overseas data centers that remotely supply significant volumes of compute to companies headquartered in Country Group D:5 or Macau. These restrictions will undermine the ability of companies headquartered in countries of concern from using U.S. advanced Super Intelligence (SI) semiconductors to train advanced SI models. Data cente
-
-**Investor interpretation:** Not assessed. Verify legal status, affected products and company exposure.
 
 ### [Notice of Receipt of Complaint; Solicitation of Comments Relating to the Public Interest](https://www.federalregister.gov/documents/2026/11/30/2026-24265/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest)
 
