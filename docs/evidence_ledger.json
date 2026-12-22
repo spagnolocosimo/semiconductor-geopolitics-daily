@@ -1,8 +1,22 @@
 {
-  "stage1_as_of": "2026-12-21T17:52:08.685676+01:00",
-  "total_candidates": 0,
-  "accepted_primary_links": 0,
-  "records": [],
+  "stage1_as_of": "2026-12-22T15:59:13.910530+01:00",
+  "total_candidates": 1,
+  "accepted_primary_links": 1,
+  "records": [
+    {
+      "title": "Additions and Revisions to the Entity List",
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list",
+      "published": "2026-12-22",
+      "effective": null,
+      "publisher": "US Federal Register",
+      "agency": "Commerce Department, Industry and Security Bureau",
+      "summary": "In this rule, the Bureau of Industry and Security (BIS) amends the Export Administration Regulations (EAR) by adding 47 entities to the Entity List, under the destinations of Brazil, People's Republic of China (China), France, Indonesia, Japan, Malaysia, Pakistan, Singapore, South Korea, Taiwan, Thailand, and the United Arab Emirates (UAE). These entities have been determined by the U.S. Government to be acting contrary to the national security or foreign policy interests of the United States. This final rule also modifies three existing entrie",
+      "verification": "primary_source_link_only",
+      "independent_corroboration": "not_checked",
+      "company_impact": "not_assessed",
+      "editorial_status": "needs_review"
+    }
+  ],
   "coverage": "US Federal Register plus any Stage 1 feeds; additional feed domains require an explicit allowlist update",
   "notice": "Primary-source provenance only; independent corroboration and financial implications are not verified."
 }
