@@ -1,6 +1,6 @@
-# Semiconductor Geopolitics | 2026-12-22
+# Semiconductor Geopolitics | 2026-12-23
 
-**As of:** 2026-12-22T15:59:38.706571+01:00  
+**As of:** 2026-12-23T15:53:16.287043+01:00  
 **Editorial status:** Automated source discovery, not independently verified news.
 
 ## The signal
@@ -14,6 +14,10 @@ The monitor separates newly published items from older policy context. It does n
 No qualifying items in this window.
 
 ## Recent (2–7 days)
+
+No qualifying items in this window.
+
+## Strategic (8–30 days)
 
 ### [Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies](https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies)
 
@@ -30,8 +34,6 @@ The Bureau of Industry and Security (BIS) is implementing a worldwide licensing 
 Notice is hereby given that the U.S. International Trade Commission has received a complaint entitled Certain 3D NAND Flash Memory Chips and Products Containing the Same, DN 3960; the Commission is soliciting comments on any public interest issues raised by the complaint or complainant's filing pursuant to the Commission's Rules of Practice and Procedure.
 
 **Investor interpretation:** Not assessed. Verify legal status, affected products and company exposure.
-
-## Strategic (8–30 days)
 
 ### [Notice of Receipt of Complaint; Solicitation of Comments Relating to the Public Interest](https://www.federalregister.gov/documents/2026/11/30/2026-24265/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest)
 
