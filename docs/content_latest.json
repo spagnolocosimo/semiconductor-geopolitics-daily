@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-25T15:46:26.260445+01:00",
+  "as_of": "2026-12-26T15:10:23.094203+01:00",
   "sections": {
     "Today": [],
     "Recent (2–7 days)": [],
@@ -14,7 +14,7 @@
         "effective": null,
         "agency": "Commerce Department, Industry and Security Bureau",
         "evidence": "official_document",
-        "age_days": 10,
+        "age_days": 11,
         "score": 5
       },
       {
@@ -27,7 +27,7 @@
         "effective": null,
         "agency": "International Trade Commission",
         "evidence": "official_document",
-        "age_days": 10,
+        "age_days": 11,
         "score": 2
       },
       {
@@ -40,7 +40,7 @@
         "effective": null,
         "agency": "International Trade Commission",
         "evidence": "official_document",
-        "age_days": 25,
+        "age_days": 26,
         "score": 2
       }
     ]
