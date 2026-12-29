@@ -1,21 +1,13 @@
 # Semiconductor Geopolitics | Editorial review queue
 
-**Stage 1 as of:** 2026-12-25T15:46:05.355559+01:00
+**Stage 1 as of:** 2026-12-26T15:10:01.916383+01:00
 **Status:** Not approved for publication. Primary-source screening is not independent fact-checking.
 
-**Candidates:** 1 | **Accepted first-party links:** 1
+**Candidates:** 0 | **Accepted first-party links:** 0
 
 ## Documents requiring editorial review
 
-### 1. [Additions and Revisions to the Entity List](https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list)
-
-- **Published:** 2026-12-22 | **Effective:** Not specified
-- **Source:** US Federal Register | **Agency:** Commerce Department, Industry and Security Bureau
-- **Source abstract:** In this rule, the Bureau of Industry and Security (BIS) amends the Export Administration Regulations (EAR) by adding 47 entities to the Entity List, under the destinations of Brazil, People's Republic of China (China), France, Indonesia, Japan, Malaysia, Pakistan, Singapore, South Korea, Taiwan, Thailand, and the United Arab Emirates (UAE). These entities have been determined by the U.S. Government to be acting contrary to the national security or foreign policy interests of the United States. This final rule also modifies three existing entrie
-- **Independent corroboration:** Not checked
-- **Company financial exposure:** Not assessed
-- **Editor actions:** Read original document; confirm scope/status; obtain independent corroboration; check relevant company filings; quantify only supported impacts.
-
+No eligible records were available. This is not proof that no geopolitical news occurred.
 ## Source verification checklist
 
 - [ ] Read original legal or government document, not only the abstract.
