@@ -1,6 +1,6 @@
-# Semiconductor Geopolitics | 2026-12-29
+# Semiconductor Geopolitics | 2026-12-30
 
-**As of:** 2026-12-29T16:09:39.912297+01:00  
+**As of:** 2026-12-30T16:08:34.896392+01:00  
 **Editorial status:** Automated source discovery, not independently verified news.
 
 ## The signal
@@ -55,5 +55,5 @@ Notice is hereby given that the U.S. International Trade Commission has received
 - A primary-source link verifies provenance, not independent corroboration or downstream financial impact.
 - No fabricated financial figures, price reactions, or geopolitical probabilities.
 
-**Coverage warnings:** microelectronics: Response did not contain a results array
+**Coverage warnings:** microelectronics: Response did not contain a results array; chip: HTTPSConnectionPool(host='www.federalregister.gov', port=443): Read timed out. (read timeout=25)
 
