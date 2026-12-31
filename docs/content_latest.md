@@ -1,6 +1,6 @@
-# Semiconductor Geopolitics | 2026-12-30
+# Semiconductor Geopolitics | 2026-12-31
 
-**As of:** 2026-12-30T16:08:34.896392+01:00  
+**As of:** 2026-12-31T16:17:16.094170+01:00  
 **Editorial status:** Automated source discovery, not independently verified news.
 
 ## The signal
@@ -11,7 +11,13 @@ The monitor separates newly published items from older policy context. It does n
 
 ## Today
 
-No qualifying items in this window.
+### [Certain Semiconductor Devices, Products Containing Same, and Components Thereof II; Notice of Institution of Investigation](https://www.federalregister.gov/documents/2026/12/31/2026-26608/certain-semiconductor-devices-products-containing-same-and-components-thereof-ii-notice-of)
+
+**Published:** 2026-12-31 | **Publisher:** US Federal Register | **Document type:** Notice
+
+Notice is hereby given that a complaint was filed with the U.S. International Trade Commission on November 24, 2026, under section 337 of the Tariff Act of 1930, as amended, on behalf of Tower Semiconductor Ltd. of Migdal Haemek, Israel; Tower U.S. Holdings, Inc. of Newport Beach, California; Newport Fab, LLC d/b/a Tower Semiconductor Newport Beach of Newport Beach, California; and Tower Semiconductor San Antonio, Inc. of San Antonio, Texas. A supplement was filed on December 15, 2026. The complaint, as supplemented, alleges violations of section 337 based upon the importation into the United States, the sale for importation, and the sale within the United States after importation of certain
+
+**Investor interpretation:** Not assessed. Verify legal status, affected products and company exposure.
 
 ## Recent (2–7 days)
 
@@ -35,14 +41,6 @@ Notice is hereby given that the U.S. International Trade Commission has received
 
 **Investor interpretation:** Not assessed. Verify legal status, affected products and company exposure.
 
-### [Notice of Receipt of Complaint; Solicitation of Comments Relating to the Public Interest](https://www.federalregister.gov/documents/2026/11/30/2026-24265/notice-of-receipt-of-complaint-solicitation-of-comments-relating-to-the-public-interest)
-
-**Published:** 2026-11-30 | **Publisher:** US Federal Register | **Document type:** Notice
-
-Notice is hereby given that the U.S. International Trade Commission has received a complaint entitled Certain Semiconductor Devices, Computing Products Containing the Same, and Components Thereof II, DN 3955; the Commission is soliciting comments on any public interest issues raised by the complaint or complainant's filing pursuant to the Commission's Rules of Practice and Procedure.
-
-**Investor interpretation:** Not assessed. Verify legal status, affected products and company exposure.
-
 ## Visual and data slots
 
 > **[TABLE]** Policy event, publication date, effective date, legal status, source.
@@ -55,5 +53,5 @@ Notice is hereby given that the U.S. International Trade Commission has received
 - A primary-source link verifies provenance, not independent corroboration or downstream financial impact.
 - No fabricated financial figures, price reactions, or geopolitical probabilities.
 
-**Coverage warnings:** microelectronics: Response did not contain a results array; chip: HTTPSConnectionPool(host='www.federalregister.gov', port=443): Read timed out. (read timeout=25)
+**Coverage warnings:** microelectronics: Response did not contain a results array
 
