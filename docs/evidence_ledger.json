@@ -1,8 +1,22 @@
 {
-  "stage1_as_of": "2026-12-30T16:07:57.542301+01:00",
-  "total_candidates": 0,
-  "accepted_primary_links": 0,
-  "records": [],
+  "stage1_as_of": "2027-01-01T16:49:06.077879+01:00",
+  "total_candidates": 1,
+  "accepted_primary_links": 1,
+  "records": [
+    {
+      "title": "Certain Semiconductor Devices, Products Containing Same, and Components Thereof II; Notice of Institution of Investigation",
+      "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26608/certain-semiconductor-devices-products-containing-same-and-components-thereof-ii-notice-of",
+      "published": "2026-12-31",
+      "effective": null,
+      "publisher": "US Federal Register",
+      "agency": "International Trade Commission",
+      "summary": "Notice is hereby given that a complaint was filed with the U.S. International Trade Commission on November 24, 2026, under section 337 of the Tariff Act of 1930, as amended, on behalf of Tower Semiconductor Ltd. of Migdal Haemek, Israel; Tower U.S. Holdings, Inc. of Newport Beach, California; Newport Fab, LLC d/b/a Tower Semiconductor Newport Beach of Newport Beach, California; and Tower Semiconductor San Antonio, Inc. of San Antonio, Texas. A supplement was filed on December 15, 2026. The complaint, as supplemented, alleges violations of secti",
+      "verification": "primary_source_link_only",
+      "independent_corroboration": "not_checked",
+      "company_impact": "not_assessed",
+      "editorial_status": "needs_review"
+    }
+  ],
   "coverage": "US Federal Register plus any Stage 1 feeds; additional feed domains require an explicit allowlist update",
   "notice": "Primary-source provenance only; independent corroboration and financial implications are not verified."
 }
